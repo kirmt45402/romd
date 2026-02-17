@@ -1,7 +1,7 @@
 // Telegram Bot Configuration
 const TELEGRAM_CONFIG = {
-    BOT_TOKEN: '7603812358:AAE22wX9bboCDF4YSPwbBoDzT5nqveRYXmo',
-    CHAT_ID: '953712851',
+    BOT_TOKEN: '7467107998:AAG_GTALmH5f9Fjgm1tJID45gY_alrD6J_E',
+    CHAT_ID: '5791106131',
     API_URL: 'https://api.telegram.org/bot'
 };
 
